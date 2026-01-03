@@ -16,6 +16,9 @@ public class Student {
  public int getAge() {
      return age;
      }
+ public String displayInfo(){
+	 return "Student Name:" + name + ", Age:" + age;
+	 }
 }
 
 
